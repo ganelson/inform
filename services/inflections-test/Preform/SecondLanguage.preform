@@ -1,0 +1,8 @@
+<regular-verb-present> ::=
+	1 | 1 | 5 | 1 | 1 | 1
+
+<to-be-present> ::=
+	am | are | is | are | are | are
+
+<to-be-past> ::=
+	was | were | was | were | were | were
