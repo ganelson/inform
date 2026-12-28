@@ -1,0 +1,55 @@
+Verb be -->
+Infinitive: be / Present participle: being / Past participle: been
+Active positive
+Tense 0: am / are / is / are / are / are
+Tense 1: was / were / was / were / were / were
+Tense 2: have been / have been / has been / have been / have been / have been
+Tense 3: had been / had been / had been / had been / had been / had been
+Tense 4: will be / will be / will be / will be / will be / will be
+Tense 5: -- / -- / -- / -- / -- / --
+Tense 6: -- / -- / -- / -- / -- / --
+Active negative
+Tense 0: am not / are not / is not / are not / are not / are not
+Tense 1: was not / were not / was not / were not / were not / were not
+Tense 2: have not been / have not been / has not been / have not been / have not been / have not been
+Tense 3: had not been / had not been / had not been / had not been / had not been / had not been
+Tense 4: will not be / will not be / will not be / will not be / will not be / will not be
+Tense 5: -- / -- / -- / -- / -- / --
+Tense 6: -- / -- / -- / -- / -- / --
+Passive positive
+Tense 0: -- / -- / -- / -- / -- / --
+Tense 1: -- / -- / -- / -- / -- / --
+Tense 2: -- / -- / -- / -- / -- / --
+Tense 3: -- / -- / -- / -- / -- / --
+Tense 4: -- / -- / -- / -- / -- / --
+Tense 5: -- / -- / -- / -- / -- / --
+Tense 6: -- / -- / -- / -- / -- / --
+Passive negative
+Tense 0: -- / -- / -- / -- / -- / --
+Tense 1: -- / -- / -- / -- / -- / --
+Tense 2: -- / -- / -- / -- / -- / --
+Tense 3: -- / -- / -- / -- / -- / --
+Tense 4: -- / -- / -- / -- / -- / --
+Tense 5: -- / -- / -- / -- / -- / --
+Tense 6: -- / -- / -- / -- / -- / --
+
+Verb mean -->
+Infinitive: mean / Present participle: meaning / Past participle: meant
+Active positive
+Tense 0: mean / mean / means / mean / mean / mean
+Tense 1: meant / meant / meant / meant / meant / meant
+Tense 2: have meant / have meant / has meant / have meant / have meant / have meant
+Tense 3: had meant / had meant / had meant / had meant / had meant / had meant
+Tense 4: will mean / will mean / will mean / will mean / will mean / will mean
+Tense 5: -- / -- / -- / -- / -- / --
+Tense 6: -- / -- / -- / -- / -- / --
+Active negative
+Tense 0: do not mean / do not mean / does not mean / do not mean / do not mean / do not mean
+Tense 1: did not mean / did not mean / did not mean / did not mean / did not mean / did not mean
+Tense 2: have not meant / have not meant / has not meant / have not meant / have not meant / have not meant
+Tense 3: had not meant / had not meant / had not meant / had not meant / had not meant / had not meant
+Tense 4: will not mean / will not mean / will not mean / will not mean / will not mean / will not mean
+Tense 5: -- / -- / -- / -- / -- / --
+Tense 6: -- / -- / -- / -- / -- / --
+Form passive as to be + meant by
+

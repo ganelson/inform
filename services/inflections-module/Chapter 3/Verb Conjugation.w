@@ -527,6 +527,7 @@ make use of the same fancy features we're allowing here.
 	if (chunk->ptoken_category == NONTERMINAL_PTC) {
 		production_list *pl;
 		for (pl = chunk->nt_pt->first_pl; pl; pl = pl->next_pl) {
+			if (nl != pl->definition_language) continue;
 			int N = 0;
 			production *pr;
 			for (pr = pl->first_pr; pr; pr = pr->next_pr) {
