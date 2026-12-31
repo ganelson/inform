@@ -29,8 +29,10 @@ int Inform6Skill::inform6_via_shell(build_skill *skill, build_step *S,
 	WRITE_TO(command, "-kE2S");
 	if (TargetVMs::debug_enabled((S->for_vm))) WRITE_TO(command, "D");
 	text_stream *ext = TargetVMs::get_unblorbed_extension(S->for_vm);
-	if (Str::eq(ext, I"ulx")) ext = I"G";
-	WRITE_TO(command, "w%S ", ext);
+	if (Str::eq(ext, I"ulx")) WRITE_TO(command, "wG ");
+	else if ((Str::len(ext) == 2) && (Str::get_first_char(ext) == 'z'))
+		WRITE_TO(command, "wv%c ", Str::get_at(ext, 1));
+	else WRITE_TO(command, "w%S ", ext);
 
 	Shell::quote_file(command, inf_F);
 	Shell::quote_file(command, S->vertex->as_file);
