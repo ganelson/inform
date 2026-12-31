@@ -499,7 +499,7 @@ heading inside a file which is supposed to contain a Chapter.
 					h2->omit_from_tree = TRUE;
 				} else {
 					Headings::move_below(h2, h);
-					h2->indentation++;
+					h2->indentation += h->indentation;
 				}
 			}
 	}
