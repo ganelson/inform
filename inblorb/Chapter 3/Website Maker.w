@@ -432,6 +432,7 @@ unfairly called "dull"). We set `lv` accordingly.
 		(lv == DOC_LEVEL)) {
 		if (current_segment) current_segment->ends_at = lc - 1;
 		current_segment = CREATE(segment);
+		current_segment->segment_url = Str::new();
 		current_segment->begins_at = lc;
 		current_segment->ends_at = MAX_SOURCE_TEXT_LINES;
 		current_segment->start_position_in_file = *latest_line_position;
@@ -457,12 +458,12 @@ void Websites::write_source_text_pages(filename *template, pathname *website_pat
 	TEMPORARY_TEXT(contents_leafname)
 	WRITE_TO(contents_leafname, "%S.html", Placeholders::read(I"SOURCEPREFIX"));
 	filename *contents_page = Filenames::in(website_pathname, contents_leafname);
-	DISCARD_TEXT(contents_leafname)
 
 	@<Devise URLs for the segments@>;
 	@<Work out how the segments link together@>;
 	@<Generate the prefatory page, which isn't a segment@>;
 	@<Generate the segment pages@>;
+	DISCARD_TEXT(contents_leafname)
 }
 
 @ Calling these URLs is a bit grand, since they are only leafnames. The
